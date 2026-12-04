@@ -1556,5 +1556,17 @@
     "location": "Overland Park, KS",
     "type": "Meetup",
     "tags": ["Security", "CISSP", "Cybersecurity", "Meetup"]
+  },
+  {
+    "id": "kcnet-2026-12-08-managing-the-chaos-the-work-behind-the-work-duane",
+    "name": "Managing the Chaos: The Work Behind the Work - Duane & Brent",
+    "group": "KC .NET User Group",
+    "description": "6:00 PM - 8:00 PM.",
+    "url": "https://www.meetup.com/kc-net-user-group/events/317694658/",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": [".NET", "C#", "ASP.NET", "Meetup"]
   }
 ]
