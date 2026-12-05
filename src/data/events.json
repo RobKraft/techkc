@@ -1568,5 +1568,17 @@
     "location": "Kansas City, MO",
     "type": "Meetup",
     "tags": [".NET", "C#", "ASP.NET", "Meetup"]
+  },
+  {
+    "id": "kc-postgres-2026-12-10-data-science-kc-event-semantic-models",
+    "name": "Data Science KC event: Semantic Models",
+    "group": "Kansas City PostgreSQL User Group",
+    "description": "6:00 PM - 8:00 PM.",
+    "url": "https://www.meetup.com/kansas-city-postgres-user-group/events/317707656/",
+    "date": "2026-12-10",
+    "endDate": "2026-12-10",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["PostgreSQL", "Database", "SQL", "Meetup"]
   }
 ]
