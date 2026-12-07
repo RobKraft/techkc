@@ -1580,5 +1580,53 @@
     "location": "Kansas City, MO",
     "type": "Meetup",
     "tags": ["PostgreSQL", "Database", "SQL", "Meetup"]
+  },
+  {
+    "id": "kc-tech-book-club-2026-12-10-casual-hang-and-coworking",
+    "name": "Casual Hang and Coworking",
+    "group": "KC Tech Book Club",
+    "description": "6:00 PM - 8:00 PM.",
+    "url": "https://www.meetup.com/kctechenthusiasts/events/317727378/",
+    "date": "2026-12-10",
+    "endDate": "2026-12-10",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Books", "Learning", "Professional Development", "Meetup"]
+  },
+  {
+    "id": "kc-tech-book-club-2027-01-14-casual-hang-and-coworking",
+    "name": "Casual Hang and Coworking",
+    "group": "KC Tech Book Club",
+    "description": "6:00 PM - 8:00 PM.",
+    "url": "https://www.meetup.com/kctechenthusiasts/events/kpkhcvykccbsb/",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Books", "Learning", "Professional Development", "Meetup"]
+  },
+  {
+    "id": "kc-tech-book-club-2027-02-11-casual-hang-and-coworking",
+    "name": "Casual Hang and Coworking",
+    "group": "KC Tech Book Club",
+    "description": "6:00 PM - 8:00 PM.",
+    "url": "https://www.meetup.com/kctechenthusiasts/events/kpkhcvykcdbpb/",
+    "date": "2027-02-11",
+    "endDate": "2027-02-11",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Books", "Learning", "Professional Development", "Meetup"]
+  },
+  {
+    "id": "kc-tech-book-club-2027-03-11-casual-hang-and-coworking",
+    "name": "Casual Hang and Coworking",
+    "group": "KC Tech Book Club",
+    "description": "6:00 PM - 8:00 PM.",
+    "url": "https://www.meetup.com/kctechenthusiasts/events/kpkhcvykcfbpb/",
+    "date": "2027-03-11",
+    "endDate": "2027-03-11",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Books", "Learning", "Professional Development", "Meetup"]
   }
 ]
