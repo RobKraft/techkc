@@ -1628,5 +1628,17 @@
     "location": "Kansas City, MO",
     "type": "Meetup",
     "tags": ["Books", "Learning", "Professional Development", "Meetup"]
+  },
+  {
+    "id": "isc2-kc-2027-04-07-isc2-kc-monthly-meeting",
+    "name": "ISC2 KC - Monthly Meeting",
+    "group": "ISC2 Kansas City",
+    "description": "6:30 PM - 8:30 PM.",
+    "url": "https://isc2kc.org/events/",
+    "date": "2027-04-07",
+    "endDate": "2027-04-07",
+    "location": "Overland Park, KS",
+    "type": "Meetup",
+    "tags": ["Security", "CISSP", "Cybersecurity", "Meetup"]
   }
 ]
