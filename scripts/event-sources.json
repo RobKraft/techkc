@@ -1,5 +1,5 @@
 {
-  "_comment": "Config for scripts/sync-events.mjs. MEETUP: every active group in src/data/groups.json with a meetupUrl is checked automatically; list Meetup groups that are not in groups.json under extraMeetupGroups. Add a group name to skipGroups to stop syncing it (Hammerspace KC: mostly makerspace classes; Code and Coffee KC, Kansas City React Meetup, KC Game Developers: Meetup won't share their calendars). OTHER SITES: sources lists non-Meetup calendars; type picks the reader: ical (any public iCal feed, e.g. a Google Calendar's .ics address), bevy (Atlassian ACE / GDG chapter API), squarespace (Squarespace events page), globalai (Global AI chapter page), eventListRss (WordPress Event List RSS), wixEvents (Wix events page). Set eventUrl when a source has no per-event link, and includeTitlesMatching to take only some events. LOCATION: feeds rarely give one, so locations sets the city for a group's new events (default: Kansas City, MO, which the calendar hides). REMOVING: when you delete a synced event from events.json, add its link to ignoreEventUrls, or for feeds without per-event links add {group, date} to ignoreGroupDates, or the next run will add it back. Events whose title contains any skipTitlesMatching text (case-insensitive) are ignored.",
+  "_comment": "Config for scripts/sync-events.mjs. MEETUP: every active group in src/data/groups.json with a meetupUrl is checked automatically; list Meetup groups that are not in groups.json under extraMeetupGroups. Add a group name to skipGroups to stop syncing it (Hammerspace KC: mostly makerspace classes; Code and Coffee KC, Kansas City React Meetup, KC Game Developers: Meetup won't share their calendars). OTHER SITES: sources lists non-Meetup calendars; type picks the reader: ical (any public iCal feed, e.g. a Google Calendar's .ics address), bevy (Atlassian ACE / GDG chapter API), squarespace (Squarespace events page), globalai (Global AI chapter page), eventListRss (WordPress Event List RSS), wixEvents (Wix events page), eventbrite (an Eventbrite organizer's public events via the official API; organizerId is the number in eventbrite.com/o/...; needs the EVENTBRITE_TOKEN secret). Set eventUrl when a source has no per-event link, and includeTitlesMatching to take only some events. LOCATION: feeds rarely give one, so locations sets the city for a group's new events (default: Kansas City, MO, which the calendar hides). REMOVING: when you delete a synced event from events.json, add its link to ignoreEventUrls, or for feeds without per-event links add {group, date} to ignoreGroupDates, or the next run will add it back. Events whose title contains any skipTitlesMatching text (case-insensitive) are ignored.",
   "horizonDays": 120,
   "defaultLocation": "Kansas City, MO",
   "extraMeetupGroups": [
@@ -51,6 +51,13 @@
       "group": "Women in Security KC",
       "url": "https://www.wiskc.org/calendar",
       "eventBaseUrl": "https://www.wiskc.org/events/"
+    },
+    {
+      "type": "eventbrite",
+      "group": "Kansas City Women in Technology",
+      "organizerId": "4568105457",
+      "url": "https://www.eventbrite.com/o/4568105457",
+      "tags": ["Women in Tech", "Community"]
     }
   ],
   "locations": {

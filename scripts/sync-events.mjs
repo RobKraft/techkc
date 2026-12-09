@@ -11,7 +11,8 @@
 //   - Meetup: each group's own calendar export (meetupUrl + "events/ical/").
 //   - config.sources: other sites, each with a `type` naming a loader below
 //     (iCal feeds, Bevy chapter API, Squarespace, Global AI, WordPress Event
-//     List RSS, Wix Events). Sources without per-event links use eventUrl.
+//     List RSS, Wix Events, Eventbrite API). Sources without per-event links
+//     use eventUrl.
 // Sources rarely give a usable location, so new events get the group's
 // configured city (or "Virtual" when the source says so).
 //
@@ -317,6 +318,27 @@ const loaders = {
     });
   },
 
+  // Eventbrite organizer, via Eventbrite's official API (needs EVENTBRITE_TOKEN, a free
+  // personal OAuth token from an Eventbrite account). Uses the venue's city when it has one.
+  async eventbrite(src) {
+    const token = process.env.EVENTBRITE_TOKEN;
+    if (!token) throw new Error('EVENTBRITE_TOKEN is not set');
+    const api = new URL(`https://www.eventbriteapi.com/v3/organizers/${src.organizerId}/events/`);
+    Object.entries({ status: 'live', order_by: 'start_asc', only_public: 'true', expand: 'venue', page_size: '50' })
+      .forEach(([k, v]) => api.searchParams.set(k, v));
+    const res = await fetch(api, { headers: { authorization: `Bearer ${token}`, 'user-agent': USER_AGENT } });
+    if (!res.ok) throw new Error(`HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
+    const data = await res.json();
+    return (data.events ?? []).map(e => {
+      const addr = e.venue?.address;
+      return instanceFromIso(e.name?.text?.trim(), e.start?.utc, e.end?.utc, e.url, {
+        virtual: Boolean(e.online_event),
+        location: addr?.city && addr?.region ? `${addr.city}, ${addr.region}` : undefined,
+        status: e.status === 'canceled' ? 'CANCELLED' : '',
+      });
+    });
+  },
+
   // Wix Events: the calendar page embeds each event's JSON (scheduling, title, slug, status).
   async wixEvents(src) {
     const html = await get(src.url);
@@ -410,7 +432,7 @@ for (const src of sources) {
       url,
       date,
       endDate: inst.endDate,
-      location: inst.virtual ? 'Virtual' : (config.locations[src.group] ?? config.defaultLocation),
+      location: inst.virtual ? 'Virtual' : (inst.location ?? config.locations[src.group] ?? config.defaultLocation),
       type: 'Meetup',
       tags: [...new Set([...(src.tags ?? []), 'Meetup'])],
     };

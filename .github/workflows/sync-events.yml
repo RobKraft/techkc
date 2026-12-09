@@ -22,6 +22,7 @@ concurrency:
 jobs:
   sync:
     runs-on: ubuntu-latest
+    environment: prod # for the EVENTBRITE_TOKEN secret
     env:
       BRANCH: auto/event-sync
       GH_TOKEN: ${{ github.token }}
@@ -36,6 +37,7 @@ jobs:
         run: node scripts/sync-events.mjs
         env:
           SYNC_SUMMARY_PATH: ${{ runner.temp }}/summary.md
+          EVENTBRITE_TOKEN: ${{ secrets.EVENTBRITE_TOKEN }}
 
       - name: Add run summary to the Actions log
         run: cat "$RUNNER_TEMP/summary.md" >> "$GITHUB_STEP_SUMMARY"
