@@ -1640,5 +1640,17 @@
     "location": "Overland Park, KS",
     "type": "Meetup",
     "tags": ["Security", "CISSP", "Cybersecurity", "Meetup"]
+  },
+  {
+    "id": "kc-tech-book-club-2027-04-08-casual-hang-and-coworking",
+    "name": "Casual Hang and Coworking",
+    "group": "KC Tech Book Club",
+    "description": "6:00 PM - 8:00 PM.",
+    "url": "https://www.meetup.com/kctechenthusiasts/events/kpkhcvykcgblb/",
+    "date": "2027-04-08",
+    "endDate": "2027-04-08",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Books", "Learning", "Professional Development", "Meetup"]
   }
 ]
