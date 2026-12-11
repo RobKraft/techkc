@@ -1652,5 +1652,65 @@
     "location": "Kansas City, MO",
     "type": "Meetup",
     "tags": ["Books", "Learning", "Professional Development", "Meetup"]
+  },
+  {
+    "id": "producttank-kc-2027-01-20-producttank-kc-apple-prediction-of-ai-experience-f",
+    "name": "ProductTank KC - Apple Prediction of AI Experience from 1987",
+    "group": "ProductTank Kansas City",
+    "description": "5:30 PM - 7:30 PM.",
+    "url": "https://www.meetup.com/producttank-kansas-city/events/317785928/",
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Product Management", "UX", "Product Strategy", "Meetup"]
+  },
+  {
+    "id": "kcpython-2026-12-12-pykc-coffee-code",
+    "name": "PyKC Coffee & Code",
+    "group": "Python KC",
+    "description": "10:00 AM - 12:30 PM.",
+    "url": "https://www.meetup.com/pythonkc/events/317781426/",
+    "date": "2026-12-12",
+    "endDate": "2026-12-12",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Python", "Django", "Data Science", "Meetup"]
+  },
+  {
+    "id": "seckc-2027-01-12-seckc-january-2027",
+    "name": "SecKC - January 2027",
+    "group": "SecKC",
+    "description": "5:00 PM - 9:00 PM.",
+    "url": "https://www.seckc.org/upcoming-events/seckc-january-2027",
+    "date": "2027-01-12",
+    "endDate": "2027-01-12",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Security", "InfoSec", "CTF", "Meetup"]
+  },
+  {
+    "id": "seckc-2027-02-09-seckc-february-2027",
+    "name": "SecKC - February 2027",
+    "group": "SecKC",
+    "description": "5:00 PM - 9:00 PM.",
+    "url": "https://www.seckc.org/upcoming-events/seckc-february-2027",
+    "date": "2027-02-09",
+    "endDate": "2027-02-09",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Security", "InfoSec", "CTF", "Meetup"]
+  },
+  {
+    "id": "seckc-2027-03-09-seckc-march-2027",
+    "name": "SecKC - March 2027",
+    "group": "SecKC",
+    "description": "5:00 PM - 9:00 PM.",
+    "url": "https://www.seckc.org/upcoming-events/seckc-march-2027",
+    "date": "2027-03-09",
+    "endDate": "2027-03-09",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Security", "InfoSec", "CTF", "Meetup"]
   }
 ]
