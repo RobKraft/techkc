@@ -1712,5 +1712,17 @@
     "location": "Kansas City, MO",
     "type": "Meetup",
     "tags": ["Security", "InfoSec", "CTF", "Meetup"]
+  },
+  {
+    "id": "data-science-kc-2027-01-14-using-economics-data-science-and-public-data-to-un",
+    "name": "Using Economics, Data Science, and Public Data to Understand a Local Market",
+    "group": "Data Science KC",
+    "description": "6:00 PM - 8:00 PM.",
+    "url": "https://www.meetup.com/data-science-kc/events/317792870/",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Data Science", "Machine Learning", "Python", "Meetup"]
   }
 ]
