@@ -321,12 +321,16 @@ const loaders = {
   // Eventbrite organizer, via Eventbrite's official API (needs EVENTBRITE_TOKEN, a free
   // personal OAuth token from an Eventbrite account). Uses the venue's city when it has one.
   async eventbrite(src) {
-    const token = process.env.EVENTBRITE_TOKEN;
+    // Trim: a pasted secret often carries a trailing newline or space.
+    const token = process.env.EVENTBRITE_TOKEN?.trim();
     if (!token) throw new Error('EVENTBRITE_TOKEN is not set');
     const api = new URL(`https://www.eventbriteapi.com/v3/organizers/${src.organizerId}/events/`);
     Object.entries({ status: 'live', order_by: 'start_asc', only_public: 'true', expand: 'venue', page_size: '50' })
       .forEach(([k, v]) => api.searchParams.set(k, v));
     const res = await fetch(api, { headers: { authorization: `Bearer ${token}`, 'user-agent': USER_AGENT } });
+    if (res.status === 401) {
+      throw new Error('Eventbrite rejected EVENTBRITE_TOKEN (401). It must be the "Private token" from eventbrite.com/platform/api-keys, not the API key or client secret.');
+    }
     if (!res.ok) throw new Error(`HTTP ${res.status} ${(await res.text()).slice(0, 200)}`);
     const data = await res.json();
     return (data.events ?? []).map(e => {
