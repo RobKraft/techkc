@@ -1712,5 +1712,41 @@
     "location": "Kansas City, MO",
     "type": "Meetup",
     "tags": ["Security", "InfoSec", "CTF", "Meetup"]
+  },
+  {
+    "id": "omaha-dev-conf-2027",
+    "name": "Omaha Software Developer Conference 2027",
+    "group": "Omaha.Dev",
+    "description": "Community-run, non-profit conference for working software engineers, focused on software development in the AI era. In person and capped at about 200 seats; sessions assume production experience. Tickets, speakers, and venue to be announced.",
+    "url": "https://omaha.dev/conf27",
+    "date": "2027-04-28",
+    "endDate": "2027-04-29",
+    "location": "Omaha, NE",
+    "type": "Conference",
+    "tags": ["Conference", "AI", "Software Development"]
+  },
+  {
+    "id": "nebraska-code-2027",
+    "name": "Nebraska.Code()",
+    "description": "Nebraska's largest developer conference: three days of full-day workshops, 60+ breakout sessions, spotlight talks, and keynotes for developers and tech professionals from across the Midwest. Early bird registration runs February 23 - March 23, 2027.",
+    "url": "https://nebraskacode.amegala.com/",
+    "date": "2027-06-23",
+    "endDate": "2027-06-25",
+    "location": "Lincoln, NE",
+    "type": "Conference",
+    "cost": "Paid",
+    "tags": ["Conference", "Multi-track", "All Topics"]
+  },
+  {
+    "id": "kcdc-2027",
+    "name": "Kansas City Developer Conference (KCDC)",
+    "description": "Kansas City's annual multi-day software development conference for developers, architects, designers, QA, and technology leaders: a workshop day (August 4) followed by two conference days (August 5-6). Kids Tech Day follows on Saturday, August 7.",
+    "url": "https://www.kcdc.info/",
+    "date": "2027-08-04",
+    "endDate": "2027-08-06",
+    "location": "Kansas City, MO",
+    "type": "Conference",
+    "cost": "Paid",
+    "tags": ["Conference", "Multi-track", "All Topics"]
   }
 ]
