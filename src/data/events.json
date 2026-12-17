@@ -1748,5 +1748,29 @@
     "type": "Conference",
     "cost": "Paid",
     "tags": ["Conference", "Multi-track", "All Topics"]
+  },
+  {
+    "id": "data-science-kc-2027-01-14-using-economics-data-science-and-public-data-to-un",
+    "name": "Using Economics, Data Science, and Public Data to Understand a Local Market",
+    "group": "Data Science KC",
+    "description": "6:00 PM - 8:00 PM.",
+    "url": "https://www.meetup.com/data-science-kc/events/317792870/",
+    "date": "2027-01-14",
+    "endDate": "2027-01-14",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Data Science", "Machine Learning", "Python", "Meetup"]
+  },
+  {
+    "id": "seckc-2027-04-13-seckc-april-2027",
+    "name": "SecKC - April 2027",
+    "group": "SecKC",
+    "description": "5:00 PM - 9:00 PM.",
+    "url": "https://www.seckc.org/upcoming-events/seckc-april-2027",
+    "date": "2027-04-13",
+    "endDate": "2027-04-13",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Security", "InfoSec", "CTF", "Meetup"]
   }
 ]
