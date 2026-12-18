@@ -1772,5 +1772,17 @@
     "location": "Kansas City, MO",
     "type": "Meetup",
     "tags": ["Security", "InfoSec", "CTF", "Meetup"]
+  },
+  {
+    "id": "kc-php-2027-04-17-weekend-hangout",
+    "name": "Weekend Hangout",
+    "group": "Kansas City PHP User Group",
+    "description": "2:30 PM - 4:30 PM.",
+    "url": "https://www.meetup.com/kcphpug/events/sqrsztykcgbwb/",
+    "date": "2027-04-17",
+    "endDate": "2027-04-17",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["PHP", "Laravel", "WordPress", "Meetup"]
   }
 ]
