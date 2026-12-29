@@ -1796,5 +1796,53 @@
     "location": "Kansas City, MO",
     "type": "Meetup",
     "tags": ["Agile", "Scrum", "Kanban", "Meetup"]
+  },
+  {
+    "id": "kcpython-2027-01-09-pykc-coffee-code",
+    "name": "PyKC Coffee & Code",
+    "group": "Python KC",
+    "description": "10:00 AM - 1:00 PM.",
+    "url": "https://www.meetup.com/pythonkc/events/317992230/",
+    "date": "2027-01-09",
+    "endDate": "2027-01-09",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Python", "Django", "Data Science", "Meetup"]
+  },
+  {
+    "id": "kcpython-2027-02-13-pykc-coffee-code",
+    "name": "PyKC Coffee & Code",
+    "group": "Python KC",
+    "description": "10:00 AM - 1:00 PM.",
+    "url": "https://www.meetup.com/pythonkc/events/317992238/",
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Python", "Django", "Data Science", "Meetup"]
+  },
+  {
+    "id": "kcpython-2027-03-13-pykc-coffee-code",
+    "name": "PyKC Coffee & Code",
+    "group": "Python KC",
+    "description": "10:00 AM - 1:00 PM.",
+    "url": "https://www.meetup.com/pythonkc/events/317992259/",
+    "date": "2027-03-13",
+    "endDate": "2027-03-13",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Python", "Django", "Data Science", "Meetup"]
+  },
+  {
+    "id": "iiba-kc-2027-01-20-producttank-kc-apple-prediction-of-ai-experience-f",
+    "name": "ProductTank KC - Apple Prediction of AI Experience from 1987",
+    "group": "International Institute of Business Analysts — KC",
+    "description": "5:30 PM - 7:30 PM.",
+    "url": "https://kansascity.iiba.org/events",
+    "date": "2027-01-20",
+    "endDate": "2027-01-20",
+    "location": "Kansas City, MO",
+    "type": "Meetup",
+    "tags": ["Business Analysis", "Requirements", "CBAP", "Meetup"]
   }
 ]
